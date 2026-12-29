@@ -1,0 +1,32 @@
+:root{--c:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;color:#eee;font:16px/1.4 system-ui,sans-serif;padding-bottom:40px}
+header{position:sticky;top:0;z-index:2;background:#000;display:flex;gap:14px;align-items:center;padding:12px 16px;border-bottom:2px solid var(--c)}
+h1{font-size:18px;letter-spacing:3px;color:var(--c)}
+#abrir{background:none;border:0;color:var(--c);font-size:26px;padding:0}
+nav{position:fixed;inset:0 auto 0 0;width:240px;background:#111;z-index:4;transform:translateX(-100%);transition:.2s;padding-top:24px}
+nav a{display:block;padding:16px 24px;color:var(--k);text-decoration:none;font-weight:600}
+body.menu nav{transform:none}
+body.menu #veu{position:fixed;inset:0;background:#0009;z-index:3}
+main{padding:16px;max-width:600px;margin:auto}
+h2{font-size:22px;color:var(--c);margin-bottom:12px}
+h3{font-size:15px;color:var(--c);margin:4px 0 8px}
+.card{background:#141414;border-radius:16px;padding:14px;margin-bottom:12px;border-left:4px solid var(--k,var(--c))}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card h3{color:var(--k)}
+small{color:#999}
+input,select{width:100%;background:#000;color:#eee;border:1px solid #333;border-radius:10px;padding:11px;font:inherit;margin-bottom:8px}
+button.b{background:var(--c);color:#000;border:0;border-radius:10px;padding:11px 16px;font:600 15px system-ui}
+button.o{background:none;color:var(--c);border:1px solid var(--c);border-radius:10px;padding:8px 12px;font:600 14px system-ui}
+.f{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.f>input,.f>select{flex:1;min-width:80px}
+.entre{justify-content:space-between;flex-wrap:nowrap}
+.barra{height:22px;background:#222;border-radius:20px;overflow:hidden;margin:10px 0}
+.barra i{display:block;height:100%;background:var(--c);transition:width .5s}
+.grande{font-size:38px;font-weight:700;color:var(--c)}
+img{width:100%;border-radius:10px;margin:8px 0;display:block}
+.feito{opacity:.4}
+.graf{display:flex;gap:6px;height:110px;align-items:flex-end;text-align:center;font-size:11px;color:#888}
+.graf div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.graf i{background:var(--c);border-radius:4px 4px 0 0;min-height:2px}
+#aviso{position:fixed;bottom:16px;left:16px;right:16px;background:var(--c);color:#000;padding:14px;border-radius:12px;font-weight:600;text-align:center;display:none;z-index:5}
